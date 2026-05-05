@@ -18,25 +18,6 @@ public class TransactionService {
     @Autowired
     private GroupMemberRepository groupMemberRepository;
 
-    //public Transaction createTransaction(Transaction t) {
-
-    //     Transaction saved = repo.save(t);
-
-    //     List<GroupMember> members = groupMemberRepository.findAll();
-
-    //     for (GroupMember gm : members) {
-
-    //         if (gm.getUser().getId().equals(t.getFromUser().getId())) {
-    //             gm.setBalance(gm.getBalance() + t.getAmount());
-    //         }
-
-    //         if (gm.getUser().getId().equals(t.getToUser().getId())) {
-    //             gm.setBalance(gm.getBalance() - t.getAmount());
-    //         }
-    //     }
-
-    //     return saved;
-    // }
 
     public List<Transaction> getAllTransactions() {
         return repo.findAll();
