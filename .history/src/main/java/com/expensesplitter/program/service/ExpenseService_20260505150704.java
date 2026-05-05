@@ -1,0 +1,17 @@
+package com.expensesplitter.program.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.expensesplitter.program.repository.ExpenseRepository;
+
+@Service
+public class ExpenseService {
+
+    @Autowired
+    private  ExpenseRepository expenseRepository;
+
+    @Autowired
+    private GroupMemberRepository g
+    
+}

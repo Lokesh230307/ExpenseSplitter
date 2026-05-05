@@ -1,0 +1,31 @@
+package com.expensesplitter.program.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.expensesplitter.program.repository.*;
+import com.expensesplitter.program.repository.ExpenseRepository;
+import com.expensesplitter.program.entity.Expense;
+import com.expensesplitter.program.entity.GroupMember;
+
+@Service
+public class ExpenseService {
+
+    @Autowired
+    private  ExpenseRepository expenseRepository;
+
+    @Autowired
+    private GroupMemberRepository groupMemberRepository;
+
+    private Expense addExpense(Expense expense){
+
+        Expense saved=expenseRepository.save(expense);
+
+        List<GroupMember>  =g
+
+    }
+
+    
+}
